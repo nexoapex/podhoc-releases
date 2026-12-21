@@ -6,6 +6,7 @@ Release documents and version history are published here and linked from the Pod
 
 ## Releases
 
+- [Podhoc 1.5.1](releases/v1.5.1-20261221154734-3c2c495.md)
 - [Podhoc 1.4.1](releases/v1.4.1-20261205044347-c478e7e.md)
 - [Podhoc 1.3.10 — more reliable listening and sign-in](releases/v1.3.10-20261114114414-602e194.md)
 - [Podhoc 1.3.10 — more reliable listening and sign-in](releases/v1.3.10-20261109125510-c8727f8.md)
